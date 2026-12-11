@@ -13,8 +13,14 @@ plugin API) stays vanilla 26.x. All of it is configured in one file, `revival.ym
 | Java | 25 |
 | Branch | `ver/26.2` |
 | Upstream | Leaf `ver/26.2` |
-| Downloads | [Releases](https://github.com/hcfrevival/RevivalPaper/releases) (`revivalpaper-26.2-<commit>.jar`) |
+| Downloads | [Releases](https://github.com/hcfrevival/RevivalPaper-Legacy/releases) (`revivalpaper-26.2-<commit>.jar`) |
 | Brand | `hcfrevival:revivalpaper` (`Bukkit.getName()` is `RevivalPaper`) |
+
+> [!IMPORTANT]
+> **This is the Minecraft 26.2 line, built on Leaf.** RevivalPaper for Minecraft 26.4 and later is built on Purpur
+> and lives at [hcfrevival/RevivalPaper](https://github.com/hcfrevival/RevivalPaper). Before moving a server there,
+> read [Upgrading from RevivalPaper-Legacy](https://github.com/hcfrevival/RevivalPaper#upgrading-from-revivalpaper-legacy):
+> a world opened on 26.4 cannot be opened on 26.2 again.
 
 > [!NOTE]
 > `ver/26.3` (Minecraft 26.3) stops at the Phase 10 merge and isn't maintained: 26.3 was dropped because of the
@@ -384,8 +390,8 @@ You need **JDK 25**, **Git** (with `user.name` and `user.email` set; patching ma
 the test scripts, and network access to PaperMC's Maven and Mojang (the build downloads the vanilla server).
 
 ```bash
-git clone https://github.com/hcfrevival/RevivalPaper.git
-cd RevivalPaper
+git clone https://github.com/hcfrevival/RevivalPaper-Legacy.git
+cd RevivalPaper-Legacy
 git checkout ver/26.2
 
 ./gradlew applyAllPatches                 # applies Paper, Purpur, Gale, Leaf and our patches
